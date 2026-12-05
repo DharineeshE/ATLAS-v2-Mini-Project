@@ -1,2 +1,1 @@
-# ATLAS-v2-Mini-Project
-ATLAS-V2: an explainable AI traffic signal controller for a simulated four-way intersection, with a Flask REST API, a live dashboard, emergency-vehicle priority and incident handling.
+ATLAS-V2 is a laptop-only digital twin of a four-way intersection. A pressure-based controller scores each approach (North, East, South, West) on queue length, waiting time, speed deficit and incident status. It grants green to the highest-pressure road for 12–36 s and logs the reason for every decision. Operators can inject vehicles, dispatch an ambulance or fire truck, block and clear roads, and compare the controller against an 18 s fixed-cycle baseline. It needs no camera, API key or database.
